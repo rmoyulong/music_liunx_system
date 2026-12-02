@@ -2,21 +2,15 @@ name: 编译音乐Linux kernel（PREEMPT_RT)
 
 on:
   workflow_dispatch:
-    inputs:
-      build_modules:
-        description: "构建 bzImage 和内核模块（false = 仅进行配置检查）"
-        required: true
-        type: boolean
-        default: true
   push:
     paths:
       - ".github/workflows/build-music-kernel.yml"
-      - "config/**"
-
+      - "patch/**"
+      
 permissions:
   contents: write
 env:
-  KERNEL_VERSION: 7.3.5
+  KERNEL_VERSION: 7.3.7
   ARCH: x86
   KERNEL_PATH: "config"
   
