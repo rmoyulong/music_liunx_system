@@ -10,7 +10,7 @@ on:
 permissions:
   contents: write
 env:
-  KERNEL_VERSION: 7.3.7
+  KERNEL_VERSION: 7.3.8
   ARCH: x86
   KERNEL_PATH: "config"
   
